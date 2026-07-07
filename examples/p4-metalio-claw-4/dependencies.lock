@@ -1,0 +1,91 @@
+dependencies:
+  breezy_term:
+    dependencies: []
+    source:
+      path: E:\code\395\breezybox\src\components\breezy_term
+      type: local
+    version: 1.0.3
+  cmake_utilities:
+    dependencies: []
+    source:
+      path: E:\code\395\breezybox\examples\p4-metalio-claw-4\components\cmake_utilities
+      type: local
+    version: 0.5.3
+  elf_loader:
+    dependencies: []
+    source:
+      path: E:\code\395\breezybox\examples\p4-metalio-claw-4\components\elf_loader
+      type: local
+    version: 1.3.1
+  esp_hosted:
+    dependencies: []
+    source:
+      path: E:\code\395\breezybox\examples\p4-metalio-claw-4\components\esp_hosted
+      type: local
+    version: 2.12.3
+  espressif/eppp_link:
+    component_hash: 04f7f31868b8ae6014c96132740a192d09611a6e46aaa7038c865ffc7e26b38f
+    dependencies:
+    - name: espressif/esp_serial_slave_link
+      registry_url: https://components.espressif.com
+      require: private
+      version: ^1.1.0
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.1.5
+  espressif/esp_serial_slave_link:
+    component_hash: ac1776806de0a6e371c84e87898bb983e19ce62aa7f1e2e5c4a3b0234a575d2c
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.1.2
+  espressif/wifi_remote_over_eppp:
+    component_hash: 06d8bc15348bbd21f1390daace36ed5adcf6026c93c5b69decc55fa04df2711a
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.3'
+    - name: espressif/eppp_link
+      registry_url: https://components.espressif.com
+      require: private
+      version: '>=0.1'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.3.2
+  idf:
+    source:
+      type: idf
+    version: 5.5.4
+  littlefs:
+    dependencies: []
+    source:
+      path: E:\code\395\breezybox\examples\p4-metalio-claw-4\components\littlefs
+      type: local
+    version: 1.22.1
+  zlib:
+    dependencies: []
+    source:
+      path: E:\code\395\breezybox\examples\p4-metalio-claw-4\components\zlib
+      type: local
+    version: 1.3.2
+direct_dependencies:
+- espressif/cmake_utilities
+- espressif/elf_loader
+- espressif/esp_hosted
+- espressif/wifi_remote_over_eppp
+- espressif/zlib
+- idf
+- joltwallet/littlefs
+- valdanylchuk/breezy_term
+manifest_hash: c89664243bf0de0cfc70461bfaa4bbaa8254d6e884fc54308a780369a772a03a
+target: esp32p4
+version: 2.0.0

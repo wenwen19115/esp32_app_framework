@@ -1,0 +1,7 @@
+dependencies:
+  idf:
+    version: '>=5.5.0'
+  valdanylchuk/breezybox:
+     version: '>=1.0.4'
+  valdanylchuk/breezy_ssh:
+     version: '>=1.0.1'

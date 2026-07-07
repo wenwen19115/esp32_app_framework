@@ -1,0 +1,21 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "my_console_io.c"
+        "net_bringup.c"
+        "elf_extras.c"
+    PRIV_REQUIRES
+        driver
+        console
+        vfs
+        nvs_flash
+        breezybox
+        breezy_term
+        breezy_metalio_lcd
+        esp_wifi_remote
+        esp_hosted
+        esp_event
+        esp_netif
+    INCLUDE_DIRS
+        "."
+)

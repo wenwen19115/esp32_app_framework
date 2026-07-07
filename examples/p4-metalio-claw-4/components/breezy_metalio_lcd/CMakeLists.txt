@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "metalio_lcd.c"
+        "esp_lcd_nv3051f.c"
+        "terminus16.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        esp_lcd
+        esp_driver_ledc
+        esp_mm
+)
